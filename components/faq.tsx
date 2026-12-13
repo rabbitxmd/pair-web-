@@ -44,6 +44,18 @@ export const FAQS = [
     a: 'Pair the bot with a code or QR, then open any chat on your linked WhatsApp and send the bot menu command to see its features. Message @rabbitxmd on Telegram if you need help.',
   },
   {
+    q: 'How is Rabbit XMD different from other WhatsApp MD bots like Knightbot-MD, Toxic-MD, Mega-MD or Silva-MD?',
+    a: 'Like other popular WhatsApp multi-device (MD) bots such as Knightbot-MD, Toxic-MD, MEGA-MD, Silva-MD, Phoenix-MD, Atlas-MD and Subzero-MD, Rabbit XMD links to your WhatsApp as a linked device and answers commands in your chats. Rabbit XMD focuses on a simple pairing website: get an 8 digit pair code or a QR in seconds, or pair through the Telegram bot @rabbitpair_bot, then use 300+ commands including group and premium commands.',
+  },
+  {
+    q: 'What does XMD mean? Is it like BWM-XMD, Khan-XMD, Vortex-XMD or Kango-XMD?',
+    a: 'XMD is a common naming style for WhatsApp multi-device bots, used by projects such as BWM-XMD, KHAN-XMD, VORTEX-XMD, KANGO-XMD, FEE-XMD, JINX-XMD, MAXX-XMD and SPIRITY-XMD. Rabbit XMD (also written RabbitXMD) is a separate bot made by MR RABBIT, with its own pairing site and command list.',
+  },
+  {
+    q: 'Can I use Rabbit XMD instead of other WhatsApp bots for my group?',
+    a: 'Yes. Rabbit XMD has many group commands for managing a WhatsApp group, plus 300+ commands overall and premium commands. Pair it with a code or QR, send the menu command, and see everything it can do. For help, message @rabbitxmd on Telegram.',
+  },
+  {
     q: 'How do I disconnect the bot?',
     a: 'Go to WhatsApp > Settings > Linked Devices, tap the Rabbit XMD session and choose Log Out. The bot will be disconnected immediately.',
   },
