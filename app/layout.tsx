@@ -32,7 +32,7 @@ export const metadata: Metadata = {
   manifest: '/manifest.webmanifest',
   formatDetection: { telephone: false, email: false, address: false },
   verification: {
-    google: process.env.NEXT_PUBLIC_GOOGLE_VERIFICATION,
+    google: process.env.NEXT_PUBLIC_GOOGLE_VERIFICATION ?? 'dtbrPRewl9Q2DCmMbj2jiyLm_xVma4WHA1U20ZMvARM',
     yandex: process.env.NEXT_PUBLIC_YANDEX_VERIFICATION,
     other: process.env.NEXT_PUBLIC_BING_VERIFICATION ? { 'msvalidate.01': process.env.NEXT_PUBLIC_BING_VERIFICATION } : undefined,
   },
